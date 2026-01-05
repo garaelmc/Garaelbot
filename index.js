@@ -21,7 +21,6 @@ const { loadbMenus } = require("./Handlers/menuHandler");
 const { loadModals } = require("./Handlers/modalHandler");
 const { loadButtons } = require("./Handlers/buttonHandler");
 
-client.config = require("./config.json");
 client.events = new Collection();
 client.commands = new Collection();
 client.buttons =new Collection();

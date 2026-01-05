@@ -1,8 +1,6 @@
 const { Activity, ActivityType } = require("discord.js");
 const { loadCommands } = require("../Handlers/commandHandler");
 
-const config = require(`${process.cwd()}/config.json`);
-
 const mongoose = require("mongoose");
 
 module.exports = {

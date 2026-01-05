@@ -1,5 +1,4 @@
 # Ignorar las credenciales y secretos (¡SÚPER IMPORTANTE!)
-.env
 config.json
 
 # Ignorar las carpetas de dependencias (pesan mucho y se instalan solas)
